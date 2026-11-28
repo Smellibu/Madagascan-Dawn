@@ -1767,7 +1767,6 @@ visible = {
 			}
 			set_temp_variable = { MAD_rc_delta = -1 }
 			MAD_rural_cooperation_adjust = yes
-			custom_effect_tooltip = MAD_RC_LOCAL_SEED_COST_TT
 			MAD_drought_recalc_national = yes
 			clr_country_flag = MAD_DROUGHT_LOCAL_SEED_PROGRAMME_ACTIVE
 		}
@@ -1961,7 +1960,6 @@ visible = {
 			modify_treasury_effect = yes
 			set_temp_variable = { MAD_rc_delta = -3 }
 			MAD_rural_cooperation_adjust = yes
-			custom_effect_tooltip = MAD_RC_DROUGHT_SEED_COST_TT
 		
 			266 = {
 				set_temp_variable = { MAD_dr_state_famine = -4 }
@@ -6781,7 +6779,6 @@ MAD_rural_cooperation_category = {
 			log = "[GetDateText]: [Root.GetName]: Decision MAD_DAHALO_RURAL_PATROLS"
 			set_temp_variable = { MAD_rc_delta = 4 }
 			MAD_rural_cooperation_adjust = yes
-			custom_effect_tooltip = MAD_RURAL_PATROLS_COOPERATION_GAIN_TT
 
 			set_temp_variable = { treasury_change = -0.20 }
 			modify_treasury_effect = yes
@@ -6976,7 +6973,6 @@ MAD_rural_cooperation_category = {
 			else = { set_temp_variable = { MAD_rc_delta = 10 } }
 			MAD_rural_cooperation_adjust = yes
 			add_stability = 0.005
-			custom_effect_tooltip = MAD_RURAL_CONSULTATIONS_REWARD_TT
 		}
 		ai_will_do = {
 			base = 1
@@ -7066,7 +7062,6 @@ MAD_rural_cooperation_category = {
 			clr_country_flag = MAD_RURAL_LOCAL_DEVELOPMENT_ACTIVE
 			set_temp_variable = { MAD_rc_delta = 7 }
 			MAD_rural_cooperation_adjust = yes
-			custom_effect_tooltip = MAD_RURAL_LOCAL_DEVELOPMENT_REWARD_TT
 		}
 		ai_will_do = {
 			base = 0
