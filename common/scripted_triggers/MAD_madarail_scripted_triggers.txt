@@ -260,3 +260,132 @@ MAD_POL_MIL_POST_2025_ROUTE_AVAILABLE = {
 		}
 	}
 }
+
+########################################################################
+# RATSIRAKA SUCCESSOR PARTY
+########################################################################
+
+# Resolve the stored party index through Millennium Dawn's native
+# party-in-power triggers so the decision tooltip names the relevant party.
+MAD_RATSIRAKA_SUCCESSOR_PARTY_NOT_IN_POWER = {
+	# Party 0: Western Autocracy
+	if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 0 } }
+		NOT = { western_autocrats_are_in_power = yes }
+	}
+	# Party 1: Western Conservatism
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 1 } }
+		NOT = { western_conservatism_are_in_power = yes }
+	}
+	# Party 2: Western Liberalism
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 2 } }
+		NOT = { western_liberals_are_in_power = yes }
+	}
+	# Party 3: Western Social Democracy
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 3 } }
+		NOT = { western_social_democrats_are_in_power = yes }
+	}
+	# Party 4: Communist State
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 4 } }
+		NOT = { emerging_communist_state_are_in_power = yes }
+	}
+	# Party 5: Anarchist Communism
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 5 } }
+		NOT = { emerging_anarchist_communism_are_in_power = yes }
+	}
+	# Party 6: Reactionary
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 6 } }
+		NOT = { emerging_reactionaries_are_in_power = yes }
+	}
+	# Party 7: Emerging Autocracy
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 7 } }
+		NOT = { emerging_autocracy_are_in_power = yes }
+	}
+	# Party 8: Moderate Shiite
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 8 } }
+		NOT = { emerging_moderate_shiite_are_in_power = yes }
+	}
+	# Party 9: Hardline Shiite
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 9 } }
+		NOT = { emerging_hardline_shiite_are_in_power = yes }
+	}
+	# Party 10: Salafist Kingdom
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 10 } }
+		NOT = { salafist_kingdom_are_in_power = yes }
+	}
+	# Party 11: Salafist Caliphate
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 11 } }
+		NOT = { salafist_caliphate_are_in_power = yes }
+	}
+	# Party 12: Neutral Muslim Brotherhood
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 12 } }
+		NOT = { neutrality_neutral_muslim_brotherhood_are_in_power = yes }
+	}
+	# Party 13: Neutral Autocracy
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 13 } }
+		NOT = { neutrality_neutral_autocracy_are_in_power = yes }
+	}
+	# Party 14: Neutral Conservatism
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 14 } }
+		NOT = { neutrality_neutral_conservatism_are_in_power = yes }
+	}
+	# Party 15: Oligarchism
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 15 } }
+		NOT = { neutrality_neutral_oligarch_are_in_power = yes }
+	}
+	# Party 16: Neutral Libertarian
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 16 } }
+		NOT = { neutrality_neutral_libertarians_are_in_power = yes }
+	}
+	# Party 17: Neutral Green
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 17 } }
+		NOT = { neutrality_neutral_green_are_in_power = yes }
+	}
+	# Party 18: Neutral Social
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 18 } }
+		NOT = { neutrality_neutral_social_are_in_power = yes }
+	}
+	# Party 19: Neutral Communism
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 19 } }
+		NOT = { neutrality_neutral_communism_are_in_power = yes }
+	}
+	# Party 20: Nationalist Right-Wing Populists
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 20 } }
+		NOT = { nationalist_right_wing_populists_are_in_power = yes }
+	}
+	# Party 21: Nationalist Fascist
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 21 } }
+		NOT = { nationalist_fascist_are_in_power = yes }
+	}
+	# Party 22: Military Junta
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 22 } }
+		NOT = { nationalist_military_junta_are_in_power = yes }
+	}
+	# Party 23: Monarchists
+	else_if = {
+		limit = { check_variable = { MAD_RATSIRAKA_SUCCESSOR_PARTY = 23 } }
+		NOT = { nationalist_monarchists_are_in_power = yes }
+	}
+}
