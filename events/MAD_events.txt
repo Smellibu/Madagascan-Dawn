@@ -5987,7 +5987,11 @@ country_event = {
 	}
 	option = {
 		name = mad_royal.4.b
-		increase_education_budget = yes
+		increase_centralization = yes
+		set_temp_variable = { party_index = 23 }
+		set_temp_variable = { party_popularity_increase = 0.05 }
+		change_relative_party_popularity = yes
+		recalculate_party = yes
 	}
 }
 

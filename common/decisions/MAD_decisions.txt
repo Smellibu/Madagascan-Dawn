@@ -5723,9 +5723,12 @@ MAD_royal_political_category = {
 
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision MAD_ROY_RESTORE_ROVA started"
-			# Ceremonial and archival consecration complements, rather than repeats, the focus's physical public works.
+			# Pay for the restoration when the decision is selected.
 			set_temp_variable = { treasury_change = -8.00 }
 			modify_treasury_effect = yes
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision MAD_ROY_RESTORE_ROVA completed"
 			267 = {
 				add_building_construction = { type = offices level = 1 instant_build = yes }
 			}
@@ -5733,8 +5736,13 @@ MAD_royal_political_category = {
 			set_temp_variable = { percent_change = 5 }
 			change_domestic_influence_percentage = yes
 			set_country_flag = MAD_ROY_ROVA_RESTORED
+			country_event = { id = mad_royal.4 days = 1 }
 		}
-		ai_will_do = { base = 1 }
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 0.5 ai_has_high_deficit = yes }
+			modifier = { factor = 0 has_active_mission = bankruptcy_incoming_collapse }
+		}
 	}
 	MAD_ROY_SEND_ROYAL_DELEGATION_TO_ISRAEL = {
 		icon = GFX_decision_generic_political_reform
