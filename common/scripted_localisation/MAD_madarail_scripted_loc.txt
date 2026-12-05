@@ -928,7 +928,7 @@ defined_text = {
 
 defined_text = {
 	name = mad_rc_mod_drought_20
-	text = { trigger = { check_variable = { MAD_drought_severity < 20 } } localization_key = MAD_RC_LINE_DROUGHT_20 }
+	text = { trigger = { NOT = { check_variable = { MAD_drought_severity > 20 } } } localization_key = MAD_RC_LINE_DROUGHT_20 }
 	text = { localization_key = MAD_RC_EMPTY }
 }
 
@@ -940,7 +940,7 @@ defined_text = {
 
 defined_text = {
 	name = mad_rc_mod_dahalo_25
-	text = { trigger = { check_variable = { MAD_dahalo_threat < 25 } } localization_key = MAD_RC_LINE_DAHALO_25 }
+	text = { trigger = { NOT = { check_variable = { MAD_dahalo_threat > 25 } } } localization_key = MAD_RC_LINE_DAHALO_25 }
 	text = { localization_key = MAD_RC_EMPTY }
 }
 
@@ -1014,6 +1014,12 @@ defined_text = {
 defined_text = {
 	name = mad_rc_mod_comazar
 	text = { trigger = { has_idea = MAD_MADARAIL_COMAZAR_FREIGHT_CONCESSION } localization_key = MAD_RC_LINE_COMAZAR }
+	text = { localization_key = MAD_RC_EMPTY }
+}
+
+defined_text = {
+	name = mad_rc_mod_monthly_floor
+	text = { trigger = { check_variable = { MAD_rural_cooperation_monthly_floor_adjustment > 0.001 } } localization_key = MAD_RC_LINE_MONTHLY_FLOOR }
 	text = { localization_key = MAD_RC_EMPTY }
 }
 

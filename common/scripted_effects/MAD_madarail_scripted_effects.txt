@@ -3508,6 +3508,7 @@ MAD_rural_cooperation_calculate_monthly_change = {
 	set_variable = { MAD_rural_cooperation_cap_adjustment = 0 }
 	set_variable = { MAD_rural_cooperation_meter_upper_adjustment = 0 }
 	set_variable = { MAD_rural_cooperation_meter_lower_adjustment = 0 }
+	set_variable = { MAD_rural_cooperation_monthly_floor_adjustment = 0 }
 	# Constitutional secularism dampens rural cooperation; open state-church cooperation strengthens it.
 	if = { limit = { has_idea = MAD_POL_SECULAR_GOVERNMENT } add_to_temp_variable = { MAD_rc_monthly_gain = -0.50 } }
 	if = { limit = { has_idea = MAD_POL_UNSECULAR_GOVERNMENT } add_to_temp_variable = { MAD_rc_monthly_gain = 0.50 } }
@@ -3639,6 +3640,8 @@ MAD_rural_cooperation_calculate_monthly_change = {
 	# but never lower. Positive gross recovery remains capped at +3.00 above.
 	if = {
 		limit = { check_variable = { MAD_rural_cooperation_monthly_change < -1.00 } }
+		set_variable = { MAD_rural_cooperation_monthly_floor_adjustment = -1.00 }
+		subtract_from_variable = { MAD_rural_cooperation_monthly_floor_adjustment = MAD_rural_cooperation_monthly_change }
 		set_variable = { MAD_rural_cooperation_monthly_change = -1.00 }
 	}
 	# Report the expected realised change after the 0-100 meter limits.

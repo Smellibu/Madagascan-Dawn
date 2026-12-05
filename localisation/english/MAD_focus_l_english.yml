@@ -2594,7 +2594,7 @@ MAD_MILITARY_SUPPORT_GENDARMERIE_desc: "The Gendarmerie is central to maintainin
 
  # --- Rural Cooperation system ---
  MAD_rural_cooperation_category: "Rural Cooperation"
- MAD_rural_cooperation_category_desc: "Rural Cooperation represents the willingness of rural communities to work with the government and its institutions. Higher cooperation helps public programmes operate more effectively, while weak cooperation makes rural administration, development and security more difficult.\nCurrent balance: §Y[?MAD_rural_cooperation|.2]/100§!.\n[MAD_RC_MONTHLY_TOTAL]\nCurrent modifier breakdown:\n[mad_rc_mod_base][mad_rc_mod_secular][mad_rc_mod_unsecular][mad_rc_mod_heritage][mad_rc_mod_non_recognition][mad_rc_mod_inflation_25][mad_rc_mod_inflation_50][mad_rc_mod_inflation_75][mad_rc_mod_corruption_minimal][mad_rc_mod_corruption_low][mad_rc_mod_stability_50][mad_rc_mod_stability_65][mad_rc_mod_government_50][mad_rc_mod_government_60][mad_rc_mod_drought_50][mad_rc_mod_drought_20][mad_rc_mod_dahalo_50][mad_rc_mod_dahalo_25][mad_rc_mod_party_focus][mad_rc_mod_focus_thriving_south][mad_rc_mod_grid][mad_rc_mod_lead][mad_rc_mod_decim][mad_rc_mod_daewoo][mad_rc_mod_comazar][mad_rc_mod_cap][mad_rc_mod_meter_upper][mad_rc_mod_meter_lower]"
+ MAD_rural_cooperation_category_desc: "Rural Cooperation represents the willingness of rural communities to work with the government and its institutions. Higher cooperation helps public programmes operate more effectively, while weak cooperation makes rural administration, development and security more difficult.\nCurrent balance: §Y[?MAD_rural_cooperation|.2]/100§!.\n[MAD_RC_MONTHLY_TOTAL]\nCurrent modifier breakdown:\n[mad_rc_mod_base][mad_rc_mod_secular][mad_rc_mod_unsecular][mad_rc_mod_heritage][mad_rc_mod_non_recognition][mad_rc_mod_inflation_25][mad_rc_mod_inflation_50][mad_rc_mod_inflation_75][mad_rc_mod_corruption_minimal][mad_rc_mod_corruption_low][mad_rc_mod_stability_50][mad_rc_mod_stability_65][mad_rc_mod_government_50][mad_rc_mod_government_60][mad_rc_mod_drought_50][mad_rc_mod_drought_20][mad_rc_mod_dahalo_50][mad_rc_mod_dahalo_25][mad_rc_mod_party_focus][mad_rc_mod_focus_thriving_south][mad_rc_mod_grid][mad_rc_mod_lead][mad_rc_mod_decim][mad_rc_mod_daewoo][mad_rc_mod_comazar][mad_rc_mod_monthly_floor][mad_rc_mod_cap][mad_rc_mod_meter_upper][mad_rc_mod_meter_lower]"
 
  # --- Rural Cooperation cost requirements (short availability tooltips) ---
  MAD_RC_AMOUNT_1: "1"
@@ -2753,9 +2753,9 @@ MAD_MILITARY_SUPPORT_GENDARMERIE_desc: "The Gendarmerie is central to maintainin
  MAD_RC_LINE_GOVERNMENT_50: "Ruling ideology popularity above 50%: §G+0.25§!\n"
  MAD_RC_LINE_GOVERNMENT_60: "Ruling ideology popularity above 60%: §G+0.50§!\n"
  MAD_RC_LINE_DROUGHT_50: "National drought severity below 50: §G+0.25§!\n"
- MAD_RC_LINE_DROUGHT_20: "National drought severity below 20: §G+0.5§!\n"
+ MAD_RC_LINE_DROUGHT_20: "National drought severity at 20 or below: §G+0.5§!\n"
  MAD_RC_LINE_DAHALO_50: "Dahalo threat below 50: §G+0.25§!\n"
- MAD_RC_LINE_DAHALO_25: "Dahalo threat below 25: §G+0.5§!\n"
+ MAD_RC_LINE_DAHALO_25: "Dahalo threat at 25 or below: §G+0.5§!\n"
  MAD_RC_LINE_PARTY_FOCUS_ROYALIST: "Royalist modifiers: §G[?MAD_rural_cooperation_party_focus_gain|=+2]§!\n"
  MAD_RC_LINE_PARTY_FOCUS_AREMA: "AREMA modifiers: §G[?MAD_rural_cooperation_party_focus_gain|=+2]§!\n"
  MAD_RC_LINE_PARTY_FOCUS_MILITARY: "Military Junta modifiers: §G[?MAD_rural_cooperation_party_focus_gain|=+2]§!\n"
@@ -2766,6 +2766,7 @@ MAD_MILITARY_SUPPORT_GENDARMERIE_desc: "The Gendarmerie is central to maintainin
  MAD_RC_LINE_DECIM: "DECIM Solar delivered: §G+0.25§!\n"
  MAD_RC_LINE_DAEWOO: "Retained Daewoo lease: §R-0.25§!\n"
  MAD_RC_LINE_COMAZAR: "Comazar freight concession: §R-0.25§!\n"
+ MAD_RC_LINE_MONTHLY_FLOOR: "Maximum monthly decline floor: §G+[?MAD_rural_cooperation_monthly_floor_adjustment|.2]§!\n"
  MAD_RC_LINE_CAP: "Gross recovery cap: §R-[?MAD_rural_cooperation_cap_adjustment|.2]§!\n"
  MAD_RC_LINE_METER_UPPER: "100-point meter limit: §R-[?MAD_rural_cooperation_meter_upper_adjustment|.2]§!\n"
  MAD_RC_LINE_METER_LOWER: "0-point meter floor: §G+[?MAD_rural_cooperation_meter_lower_adjustment|.2]§!\n"

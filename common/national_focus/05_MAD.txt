@@ -10892,6 +10892,7 @@ focus_tree = {
 			log = "[GetDateText]: [Root.GetName]: Focus MAD_POL_MIL_SOUTHERN_SECURITY"
 			set_temp_variable = { MAD_rc_delta = 4 }
 			MAD_rural_cooperation_adjust = yes
+			custom_effect_tooltip = MAD_RC_MONTHLY_POS_025_TT
 			if = {
 				limit = {
 					NOT = { has_country_flag = MAD_DAHALO_DEFEATED }
@@ -10928,6 +10929,7 @@ focus_tree = {
 			log = "[GetDateText]: [Root.GetName]: Focus MAD_POL_MIL_GENDARMERIE_REFORM"
 			set_temp_variable = { MAD_rc_delta = 3 }
 			MAD_rural_cooperation_adjust = yes
+			custom_effect_tooltip = MAD_RURAL_COOP_FOCUS_GAIN_GENDARMERIE_TT
 			set_country_flag = MAD_MIL_GENDARMERIE_REFORMED
 		}
 
@@ -11055,6 +11057,7 @@ focus_tree = {
 				add_idea = MAD_MIL_NATIONAL_RECONSTRUCTION_III
 			}
 			set_country_flag = MAD_MIL_PUBLIC_WORKS_AUTHORIZED
+			custom_effect_tooltip = MAD_RC_MONTHLY_POS_025_TT
 			MAD_rural_cooperation_calculate_monthly_change = yes
 		}
 
