@@ -8731,6 +8731,10 @@ focus_tree = {
 			focus = MAD_POL_ROY_TAMIMA_SACRED_HERITAGE
 			focus = MAD_POL_ROY_PEOPLES_GUARDIANS
 		}
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		available = {
+			nationalist_monarchists_are_in_power = yes
+		}
 
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus MAD_POL_ROY_CROWN_QUESTION"
@@ -8748,9 +8752,9 @@ focus_tree = {
 		icon = Focus_generic_monarchist_sentiment
 		x = -4
 		y = 1
-		relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
+relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
 		cost = 3
-		prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
+prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ECONOMY }
 		available = {
 			nationalist_monarchists_are_in_power = yes
@@ -8785,9 +8789,9 @@ focus_tree = {
 		icon = alliance
 		x = -2
 		y = 1
-		relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
+relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
 		cost = 3
-		prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
+prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY FOCUS_FILTER_ECONOMY }
 		available = {
 			nationalist_monarchists_are_in_power = yes
@@ -8809,11 +8813,11 @@ focus_tree = {
 	focus = {
 		id = MAD_POL_ROY_KINGS_MANDATE
 		icon = monarchism
-		x = 0
+		x = -2
 		y = 2
-		relative_position_id = MAD_POL_ROY_CROWN_QUESTION
+relative_position_id = MAD_POL_ROY_CROWN_QUESTION
 		cost = 3
-		prerequisite = { focus = MAD_POL_ROY_CROWN_QUESTION }
+prerequisite = { focus = MAD_POL_ROY_CROWN_QUESTION }
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available = {
@@ -8847,9 +8851,9 @@ focus_tree = {
 		icon = Generic_Religious_Unity
 		x = 0
 		y = 1
-		relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
+relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
 		cost = 3
-		prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
+prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available = {
 			nationalist_monarchists_are_in_power = yes
@@ -8963,9 +8967,9 @@ focus_tree = {
 		icon = focus_generic_court
 		x = 4
 		y = 1
-		relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
+relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
 		cost = 3
-		prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
+prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available = {
 			nationalist_monarchists_are_in_power = yes
@@ -9091,9 +9095,9 @@ focus_tree = {
 		icon = focus_tradition
 		x = 3
 		y = 1
-		relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
+relative_position_id = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL
 		cost = 3
-		prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
+prerequisite = { focus = MAD_POL_ROY_ONE_MADAGASCAR_MANY_HOUSES_FINAL }
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		available = {
 			nationalist_monarchists_are_in_power = yes
@@ -9691,11 +9695,11 @@ focus_tree = {
 	focus = {
 		id = MAD_POL_ROY_CROWNLESS_CONSTITUTION
 		icon = monarchism_constitution
-		x = -2
+		x = 0
 		y = 2
-		relative_position_id = MAD_POL_ROY_CROWN_QUESTION
+relative_position_id = MAD_POL_ROY_CROWN_QUESTION
 		cost = 3
-		prerequisite = { focus = MAD_POL_ROY_CROWN_QUESTION }
+prerequisite = { focus = MAD_POL_ROY_CROWN_QUESTION }
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		available = {
 			nationalist_monarchists_are_in_power = yes
@@ -9731,10 +9735,6 @@ focus_tree = {
 		cost = 3
 		prerequisite = { focus = MAD_POL_ROY_SACRED_CONSTITUTION }
 		search_filters = { FOCUS_FILTER_POLITICAL }
-		available = {
-			nationalist_monarchists_are_in_power = yes
-		}
-		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		available = {
 			nationalist_monarchists_are_in_power = yes
 		}
